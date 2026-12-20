@@ -28,3 +28,7 @@ Watch the left rear tire hit standing water. The spray catches the floodlights a
 Open a project for its shot list, tools and sample prompts. Click an image to open the MP4 or download the web preview. To render the chase on an Apple Silicon Mac, see [Cinematic Renderer](https://github.com/zep1n/cinematic-renderer).
 
 Night Run uses a still image for selected surface details. Tidal 37 and Wangque combine 3D rendering with compositing. The equestrian films explore both 3D previsualization and generative video. Credits are listed on the project pages. Third-party materials retain their original licenses.
+
+## License
+
+The author’s original contributions are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties it defines. This grant does not cover third-party footage, music, or other material owned by others. See the credits on each film page.

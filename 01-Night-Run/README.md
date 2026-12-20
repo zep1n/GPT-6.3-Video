@@ -1,4 +1,4 @@
-[全部作品](../README.md) · [English](README.en.md) · [开源 Skill](https://github.com/zep1n/cinematic-renderer/blob/main/README.zh-CN.md)
+[全部作品](../README.md) · [English](README.en.md) · [渲染 Skill](https://github.com/zep1n/cinematic-renderer/blob/main/README.zh-CN.md)
 
 # 01　NIGHT RUN · 雨夜追车
 
